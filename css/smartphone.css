@@ -1,0 +1,239 @@
+/* ------------------ SMART PHONE -------------------------- */
+@media only screen and (max-width: 767px) {
+
+
+/*-------------------------- HEADER -----------------------------*/
+#mainheader
+{
+	height: 190px;
+	width: 100%;
+}
+#header-top
+{
+	background-color: #385723;
+	height: 30px;
+	line-height: 30px;
+	text-align: center;
+	font-family: arial;
+	font-size: 14px;
+	font-weight: bold;
+	color: white;
+}
+#header-middle
+{
+	background-image: url(../images/header_img_01_smartphone.jpg);
+	height: 160px;
+	padding-top: 30px;
+}
+#logo
+{
+	height: 100px;
+	padding-left: 30px;
+}
+#socialnav
+{
+	display: none;
+}
+/*-------------------------- MAIN MENU -----------------------------*/
+#topnav
+{
+	position: absolute;
+	left: 0;
+	top: 0;
+	height: 30px;
+	width: 100%;
+}
+#hamburger
+{
+
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+	text-align: center;
+	background-color: #000000;
+	color: #ffffff;
+}
+ul.topmenu
+{
+	position: absolute;
+	padding: 0;
+	margin: 0;
+	display: none;
+}
+ul.dropdownmenu
+{
+	padding: 0;
+	margin-top: 10;
+	list-style: none;
+	position: relative;
+}
+li.topitem
+{
+	background-color: #385723;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 30px;
+	padding-right: 30px;
+	border: 1px solid black;
+}
+li.dropdownitem
+{
+	background-color: #385723;
+	height: 30px;
+	line-height: 30px;
+	padding-left: 30px;
+	padding-right: 30px;
+	border: 1px solid black;
+
+}
+li a
+{
+	font-family: arial;
+	font-size: 12px;
+	font-weight: bold;
+	color: white;
+	text-decoration: none;
+}
+li.topitem:hover
+{
+	background-color: #7aa65d;
+}
+li.dropdownitem:hover
+{
+	background-color: #7aa65d;
+}
+#topnav:hover ul.topmenu 
+{
+	visibility: visible;
+	display:block;
+}
+/*-------------------------- INFO -----------------------------*/
+main
+{
+	background-color: white;
+}
+article
+{
+	padding-top: 10px;
+	padding-left: 20px;
+	padding-right: 20px;
+	font-family: arial;
+	font-size: 12px;
+	color: black;
+}
+.featuredimage
+{
+	width: 100%;
+}
+h1
+{
+	font-family: arial;
+	font-size: 12px;
+	color: black;
+}
+h2
+{
+	font-family: arial;
+	font-size: 14px;
+	color: black;
+}
+/*-------------------------- RIGHT MENU -----------------------------*/
+aside
+{
+	margin-left: auto;
+	margin-right: auto;
+	width: 200px;
+}
+form
+{
+	border: 1px black solid;
+	padding-top: 10px;
+	padding-left: 10px;
+	padding-bottom: 0px;
+	margin: 10px;
+	margin-top: 20px;
+	font-size: 10px;
+	background-color: white;
+}
+.button
+{
+	border: 1px solid black;
+	background-color : #dddddd; 
+	font-size: 10px;    
+}
+input[type=text], input[type=password]
+{
+	padding: 5px 5px;
+	box-sizing: border-box;
+	border: 1px solid black;
+	background-color : #dddddd; 
+	font-size: 10px;
+}
+#rightnav
+{
+	margin-top: 20px;
+}
+ul.rightmenu
+{
+    border: 1px black solid;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-bottom: 0px;
+    margin: 10px;
+    font-size: 10px;
+    background-color: white;
+}
+li
+{
+	list-style-type: none;
+}
+li.rightitem
+{
+	margin-bottom: 10px;
+	background-color: #385723;
+	height: 30px;
+	width: 150px;
+	line-height: 30px;
+	text-align: center;
+	border: 2px solid black;
+}
+li.rightitem:hover 
+{
+	background: #7aa65d;
+}
+
+/*-------------------------- FOOTER -----------------------------*/
+footer
+{
+	clear: both;
+	width: 100%;
+	background-color: black;
+}
+
+#footercontainer
+{
+	width: 200px;
+	margin-left: auto;
+	margin-right: auto;
+}
+.footersection
+{
+	margin: 10px;
+	padding-top: 20px;
+	font-family: arial;
+	font-size: 14px;
+	color: white;
+	text-align: center;
+	background-color: black;
+}
+h3
+{
+	font-family: arial;
+	font-size: 14px;
+	color: #eeef86;
+}
+
+
+/* --------------------------------------------------------- */
+}
+

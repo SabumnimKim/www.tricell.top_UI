@@ -1,0 +1,244 @@
+/* ------------------ TABLET ------------------------------------- */
+@media only screen and (min-width: 768px) and (max-width: 1023px){
+
+
+/*-------------------------- HEADER -----------------------------*/
+#mainheader
+{
+	background-color: #96bf7b;
+	height: 200px;
+	width: 100%;
+}
+#header-top
+{
+	height: 30px;
+	line-height: 30px;
+	background-color: #385723;
+	text-align: center;
+	font-family: arial;
+	font-size: 14px;
+	font-weight: bold;
+	color: white;
+}
+#header-middle
+{
+	background-image: url(../images/header_img_01.jpg);
+	position: relative;  
+	height: 170px;
+	padding-top: 30px;
+}
+#logo
+{
+	height: 100px;
+	margin-left: 100px;
+}
+#hamburger
+{
+	display: none;
+}
+#socialnav
+{
+	display: none;
+}
+/*-------------------------- MAIN MENU -----------------------------*/
+#topnav
+{
+	position: absolute;
+	background-color: black;
+	height: 50px;
+	width: 100%;
+}
+ul.topmenu
+{
+	padding: 0;
+	margin: 0;
+	width: 720px;
+	margin-left: auto;
+	margin-right: auto;
+
+}
+ul.dropdownmenu
+{
+	visibility: hidden;
+	position: absolute;
+	padding: 0;
+	margin: 0;
+}
+li.topitem
+{
+	margin-top: 2px;
+	margin-bottom: 2px;
+	background-color: #385723;
+	display: inline;
+	height: 42px;
+	line-height: 42px;
+	padding-left: 30px;
+	padding-right: 30px;
+	float: left;
+	border: 2px solid black;
+}
+li.dropdownitem
+{
+	background-color: #385723;
+	display: inline;
+	height: 42px;
+	line-height: 42px;
+	padding-left: 30px;
+	padding-right: 30px;
+	border: 1px solid black;
+}
+li a
+{
+	font-family: arial;
+	font-size: 12px;
+	font-weight: bold;
+	color: white;
+	text-decoration: none;
+}
+li.topitem:hover
+{
+	background-color: #7aa65d;
+}
+li.dropdownitem:hover
+{
+	background-color: #7aa65d;
+}
+
+li.topitem:hover li.dropdownitem
+{
+	visibility: visible;
+	display:block;
+}
+
+/*-------------------------- INFO -----------------------------*/
+main
+{
+	margin-top: 50px;
+	margin-left: auto;
+	margin-right: auto;
+	width: 720px;
+	background-color: white;
+}
+article
+{
+	width: 700px;
+	padding: 5px;
+	font-family: arial;
+	font-size: 12px;
+	color: black;
+}
+h1
+{
+	font-family: arial;
+	font-size: 12px;
+	color: black;
+}
+h2
+{
+	font-family: arial;
+	font-size: 14px;
+	color: black;
+}
+/*-------------------------- RIGHT MENU -----------------------------*/
+aside
+{
+	width: 720px;
+
+}
+form
+{
+	width: 200px;
+	border: 1px black solid;
+	padding-top: 10px;
+	padding-left: 10px;
+	padding-bottom: 0px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 20px;
+	font-size: 10px;
+	background-color: white;
+}
+.button
+{
+	border: 1px solid black;
+	background-color : #dddddd; 
+	font-size: 10px;    
+}
+input[type=text], input[type=password]
+{
+	padding: 5px 5px;
+	box-sizing: border-box;
+	border: 1px solid black;
+	background-color : #dddddd; 
+	font-size: 10px;
+}
+#rightnav
+{
+
+}
+ul.rightmenu
+{
+	padding: 0;
+	width: 400px;
+	margin-left: auto;
+	margin-right: auto;
+}
+li
+{
+	list-style-type: none;
+}
+li.rightitem
+{
+	margin: 2px;
+	background-color: #385723;
+	display: inline;
+	height: 32px;
+	line-height: 32px;
+	padding-left: 30px;
+	padding-right: 30px;
+	float: left;
+	border: 2px solid black;
+	margin-bottom: 20px;
+}
+li.rightitem:hover 
+{
+	background: #7aa65d;
+}
+
+/*-------------------------- FOOTER -----------------------------*/
+footer
+{
+	clear: both;
+	width: 100%;
+	background-color: black;
+	overflow: auto;
+}
+
+#footercontainer
+{
+	margin-top: 50px;
+	margin-left: auto;
+	margin-right: auto;
+	background-color: black;
+}
+.footersection
+{
+	width: 210px;
+	margin: 10px;
+	float: left;
+	font-family: arial;
+	font-size: 14px;
+	color: white;
+	text-align: center;
+	background-color: black;
+}
+h3
+{
+	font-family: arial;
+	font-size: 14px;
+	color: #eeef86;
+}
+
+
+/* --------------------------------------------------------------- */
+}
